@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: liaoheng/Common
-          ref: 9ae232b4
+          ref: 9ae232b4e64d358eab31c798af4d9fdcffb8c40a
           path: _common
 
       - name: Set up JDK 17
